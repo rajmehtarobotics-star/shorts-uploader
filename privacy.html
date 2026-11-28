@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy: shorts-uploader</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><a href="./">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="meta">shorts-uploader · Last updated 28 November 2026</p>
+
+<h2>Who this applies to</h2>
+<p>shorts-uploader is a private, internal tool. Its only user is its owner, who authorises it with Google OAuth to manage
+the owner's own YouTube channels. It also handles the public comments that YouTube viewers leave on those channels, as
+described below.</p>
+
+<h2>YouTube API Services</h2>
+<p>shorts-uploader uses YouTube API Services. By using it you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Data the tool accesses</h2>
+<ul>
+<li><strong>Owner's channel and videos:</strong> channel ID and title, video IDs, titles, privacy status, and view, like
+and comment counts for the owner's own videos.</li>
+<li><strong>Comments on the owner's videos:</strong> comment ID, comment text, the commenter's public display name and
+public channel ID, and the number of replies.</li>
+<li><strong>Public trend data:</strong> titles and view counts of publicly listed popular videos, used only to
+see which topics are popular. The data is kept for the current day only.</li>
+<li><strong>OAuth credentials:</strong> a refresh token for each of the owner's channels.</li>
+</ul>
+<p>The tool never accesses any other channel's private data, uses no cookies or tracking, and has no
+website users of its own.</p>
+
+<h2>How the data is used</h2>
+<ul>
+<li>Video statistics show the owner which videos help viewers most, and guide which topics come next.</li>
+<li>Comment text is used to draft short replies and to collect topic requests from viewers. To draft a reply,
+<strong>the comment text (without the commenter's name) is sent to a third-party AI text provider</strong>
+(for example Groq, Cloudflare Workers AI, Google Gemini, NVIDIA or OpenRouter, depending on availability). The owner reviews
+every drafted reply before it is posted.</li>
+<li>Credentials are used only to call YouTube API Services for the owner's channels.</li>
+</ul>
+
+<h2>Storage, sharing and retention</h2>
+<ul>
+<li>Data is stored in the owner's private GitHub repository. OAuth refresh tokens are stored as encrypted GitHub
+Actions secrets and are never written to files.</li>
+<li>Data is not sold, rented or shared with anyone, except the comment text sent to AI providers as described above.</li>
+<li>Statistics for the owner's videos are refreshed every day and kept for up to 400 recent videos.</li>
+<li>A drafted reply, including the commenter's name and the comment text, is kept until the owner approves it and it is
+posted, and is deleted automatically after 30 days at most. After that, only the comment ID is kept, so the same comment
+is not handled twice.</li>
+</ul>
+
+<h2>Revoking access and deleting data</h2>
+<p>The owner can revoke this tool's access at any time from the
+<a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. When access is
+revoked, the tool's stored statistics for that channel are deleted on its next run. A commenter who wants their comment
+data removed can delete the comment on YouTube or contact the owner at the address below, and the data will be removed promptly.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:raj.mehta.robotics@gmail.com">raj.mehta.robotics@gmail.com</a></p>
+</body></html>
